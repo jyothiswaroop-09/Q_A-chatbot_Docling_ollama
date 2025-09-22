@@ -61,17 +61,14 @@ Answer:
 Python 3.9+
 Ollama installed locally
 Dependencies in requirements.txt:
-streamlit>=1.25.0
-pandas
-pyMuPDF
-docling>=0.1.0
-langchain>=0.1.0
-langchain-community>=0.0.241
-faiss-cpu>=1.7.4
-sentence-transformers>=2.2.2
-huggingface-hub>=0.16.4
-tqdm>=4.66.1
-pydantic>=2.6.2
+streamlit==1.28.0
+python-dotenv==1.0.1
+docling==0.1.5
+langchain==0.1.129
+langchain-community==0.1.11
+faiss-cpu==1.7.4
+pandas==2.1.0
+numpy==1.26.0
 ```
 ## 🔮 Future Enhancements
 ```
